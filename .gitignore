@@ -1,0 +1,18 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+
+# Segredos — NUNCA versionar
+.env
+*.key
+
+# Artefatos gerados
+build/
+dist/
+node_modules/
+*.log
